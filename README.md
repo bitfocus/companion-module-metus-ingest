@@ -1,5 +1,16 @@
-# companion-module-metus-technology-ingest-controller
+# companion-module-metus-ingest
 
-This module allows you to control [Metus Ingest](https://www.metus.com/metus-ingest/) using the [IngestWeb API](https://metuskb.atlassian.net/wiki/spaces/INGEST/pages/3182559237/Metus+IngestWEB+Controller).
+Bitfocus Companion module. Controls Metus Ingest through the IngestWeb API.
 
-See [HELP.md](./companion/HELP.md) and [LICENSE](./LICENSE)
+See [HELP.md](./companion/HELP.md), [CHANGELOG.md](./companion/CHANGELOG.md) and [LICENSE](./LICENSE).
+
+## Development
+
+Requires Node.js 26 and Yarn 4 (via corepack).
+
+```sh
+yarn install
+yarn format    # prettier
+yarn test
+yarn package   # build the module package
+```

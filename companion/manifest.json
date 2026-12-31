@@ -1,12 +1,14 @@
 {
-	"id": "metus-technology-ingest-controller",
-	"name": "Metus Technology Ingest Controller",
-	"shortname": "ingest-controller",
-	"description": "Ingest controller.",
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "metus-ingest",
+	"name": "metus-ingest",
+	"shortname": "Ingest",
+	"description": "Controls Metus Ingest through IngestWeb",
 	"version": "0.0.0",
 	"license": "MIT",
-	"repository": "git+https://github.com/bitfocus/companion-module-metus-technology-ingest-controller.git",
-	"bugs": "https://github.com/bitfocus/companion-module-metus-technology-ingest-controller/issues",
+	"repository": "git+https://github.com/bitfocus/companion-module-metus-ingest.git",
+	"bugs": "https://github.com/bitfocus/companion-module-metus-ingest/issues",
 	"maintainers": [
 		{
 			"name": "Metus Technology",
@@ -14,13 +16,13 @@
 		}
 	],
 	"runtime": {
-		"type": "node18",
+		"type": "node26",
 		"api": "nodejs-ipc",
 		"apiVersion": "0.0.0",
-		"entrypoint": "../main.js"
+		"entrypoint": "../src/main.js"
 	},
-	"legacyIds": ["metus-ingest"],
+	"legacyIds": [],
 	"manufacturer": "Metus Technology",
-	"products": ["Ingest Controller"],
-	"keywords": []
+	"products": ["Ingest"],
+	"keywords": ["Software", "Recording", "Capture"]
 }
